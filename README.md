@@ -1,6 +1,6 @@
 # pegada-code
 
-[![AI coding CO2e: 0.0522–2.05 kg](https://img.shields.io/badge/AI%20coding%20CO2e-0.0522%E2%80%932.05%20kg-4c8c4a)](https://github.com/GreenSeal-dev/pegada-code/blob/main/METHODOLOGY.md)
+[![AI coding CO2e: 0.0562–2.35 kg](https://img.shields.io/badge/AI%20coding%20CO2e-0.0562%E2%80%932.35%20kg-4c8c4a)](https://github.com/GreenSeal-dev/pegada-code/blob/main/METHODOLOGY.md)
 
 **Estimate the energy and carbon footprint of AI coding agents in your project, from the tokens and models they use.**
 
