@@ -7,6 +7,11 @@
 *Pegada* is Portuguese for *footprint*. pegada-code is the first tool of the pegada family: a Claude Code plugin
 backed by `pegada`, a small, dependency-free Python engine that other agent integrations can reuse.
 
+<p align="center">
+  <img src="docs/demo/demo.svg" alt="Demo: the pegada status line growing during a session, the project report with energy and emissions ranges by token class and model, and the README badge snippet" width="820">
+</p>
+<p align="center"><sub>Synthetic demo data · regenerate with <code>python3 docs/demo/make_demo.py</code></sub></p>
+
 > **Coefficients v0.2.0 are derived, not measured.** Output-token, per-response and embodied values follow
 > [EcoLogits](https://ecologits.ai). Prompt-token (prefill) and cache-read values are first-principles estimates
 > on EcoLogits' hardware assumptions. Every value is a range with a cited source; see
@@ -26,6 +31,11 @@ backed by `pegada`, a small, dependency-free Python engine that other agent inte
 - **Adds a live status line.** `/pegada-setup` appends `🌱 0.2–9.1 gCO2e · 0.6–14 Wh` for the current session
   to your status line.
 - **Makes a badge.** `/pegada badge` prints a shields.io snippet for your README.
+
+<p align="center">
+  <img src="docs/demo/claude-code-badge.png" alt="Claude Code after /pegada badge: the badge snippet, with the live 🌱 gCO2e and Wh status line at the bottom" width="600">
+</p>
+<p align="center"><sub>In Claude Code: <code>/pegada badge</code>, with the live status line at the bottom</sub></p>
 
 ## Install
 
@@ -106,6 +116,7 @@ Repository layout:
 | `src/pegada_code/` | Claude Code integration: hooks, status line, setup, CLI |
 | `skills/`, `hooks/`, `bin/`, `.claude-plugin/` | plugin and marketplace |
 | `tests/` | `python3 -m unittest discover -s tests -t tests` |
+| `docs/demo/` | README demo from synthetic data: `python3 docs/demo/make_demo.py` (needs `npx`; `glow` optional) |
 
 ## Related work
 
